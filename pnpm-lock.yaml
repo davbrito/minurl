@@ -24,10 +24,10 @@ importers:
         version: 5.3.2
       '@hono/session':
         specifier: ^0.2.0
-        version: 0.2.3(hono@4.13.23)
+        version: 0.2.3(hono@5.0.3)
       '@hono/zod-validator':
         specifier: ^0.9.0
-        version: 0.9.1(hono@4.13.23)(zod@4.6.7)
+        version: 0.9.1(hono@5.0.3)(zod@4.6.7)
       '@tailwindcss/vite':
         specifier: ^4.3.1
         version: 4.3.5(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0))
@@ -38,8 +38,8 @@ importers:
         specifier: 1.0.0-rc.3
         version: 1.0.0-rc.3(@cloudflare/workers-types@5.20261210.1)(@types/better-sqlite3@7.6.13)(@types/mssql@9.1.9(supports-color@10.2.2))(mssql@11.0.1(supports-color@10.2.2))(valibot@1.4.2(typescript@6.0.3))(zod@4.6.7)
       hono:
-        specifier: ^4.12.25
-        version: 4.13.23
+        specifier: ^5.0.3
+        version: 5.0.3
       isbot:
         specifier: ^5.1.42
         version: 5.2.6
@@ -2058,9 +2058,9 @@ packages:
   hermes-parser@0.25.1:
     resolution: {integrity: sha512-6pEjquH3rqaI6cYAXYPcz9MS4rY6R4ngRgrgfDshRptUZIc3lw0MCIJIGDj9++mfySOuPTHB4nrSW99BCvOPIA==}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.3:
+    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+    engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -3601,14 +3601,14 @@ snapshots:
 
   '@fontsource-variable/roboto-flex@5.3.2': {}
 
-  '@hono/session@0.2.3(hono@4.13.23)':
+  '@hono/session@0.2.3(hono@5.0.3)':
     dependencies:
-      hono: 4.13.23
+      hono: 5.0.3
       jose: 6.2.10
 
-  '@hono/zod-validator@0.9.1(hono@4.13.23)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@5.0.3)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.23
+      hono: 5.0.3
       zod: 4.6.7
 
   '@humanfs/core@0.19.2':
@@ -4783,7 +4783,7 @@ snapshots:
     dependencies:
       hermes-estree: 0.25.1
 
-  hono@4.13.23: {}
+  hono@5.0.3: {}
 
   hookified@1.15.1: {}
 
